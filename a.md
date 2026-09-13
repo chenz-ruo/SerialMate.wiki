@@ -1,1 +1,3 @@
-Welcome to the SerialMate wiki!
+# Wiki 页面说明
+
+本 Wiki 的内容已迁移到首页及左侧专题页面，请从 [首页](Home) 开始浏览。
